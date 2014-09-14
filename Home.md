@@ -1,5 +1,11 @@
 ## Change log:
 
+**v1.3.0** Class extends EventEmitter to add event handlers to the instance.
+* Enables adding event handlers to the class instance not just to the host objects.
+* Additional instance event handlers are run on all hosts in addition to the default handlers.
+* Fully backward compatible.
+* Updated readme with new detail.
+
 **v1.2.3** Added command idle time out.
 * Closes the connection when a command requires a response from the session that is not handled causing it to wait indefinitely. When triggered the onEnd callback is called with the command response added to the sessionText so you can see what caused the time out.  
 
