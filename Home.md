@@ -1,4 +1,6 @@
 ## Change log:
+**v1.3.1** Minor fix and raised an error event if closed event received an error.
+* Updates to readme.
 
 **v1.3.0** Class extends EventEmitter to add event handlers to the instance.
 * Enables adding event handlers to the class instance not just to the host objects.
