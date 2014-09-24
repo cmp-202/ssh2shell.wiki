@@ -1,5 +1,5 @@
 ## Change log:
-**v1.3.1** Minor fix and raised an error event if closed event received an error.
+**v1.3.1** Minor fix to add buffer to sessionText when SSH authentication failed and raised an error event if closed event error.
 * Updates to readme.
 
 **v1.3.0** Class extends EventEmitter to add event handlers to the instance.
