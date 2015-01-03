@@ -1,4 +1,7 @@
 ## Change log:
+**v1.3.5** Added new test file for sudo and su commands, also added `>` to command prompt detection.
+* Updated readme with new sudo information.
+
 **v1.3.1** Minor fix to add buffer to sessionText when SSH authentication failed and raised an error event if closed event error.
 * Updates to readme.
 
