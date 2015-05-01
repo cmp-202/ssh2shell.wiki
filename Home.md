@@ -1,4 +1,6 @@
 ## Change log:
+**v1.4.1** Fixed prompt detection when no password is required for sudo
+
 **v1.3.9** Added a more robust console garbage character collection and altered if statement structure for password prompt checks.
 
 **v1.3.5** Added new test file for sudo and su commands, also added `>` to command prompt detection.
