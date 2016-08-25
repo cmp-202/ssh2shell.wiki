@@ -1,5 +1,7 @@
 ## Change log:
-**v1.4.1** Fixed prompt detection when no password is required for sudo
+**v1.5.1** Enabled access to all ssh2.connect parameters in host.server. Added fingerprint validation method to readme. Enabled onError handler to be added to host object and updated readme with its definition.
+
+**v1.4.1** Fixed prompt detection when no password is required for sudo.
 
 **v1.3.9** Added a more robust console garbage character collection and altered if statement structure for password prompt checks.
 
