@@ -1,4 +1,6 @@
 ## Change log:
+**v1.6.2** Added pipe, unpipe and associated events along with ssh2shell.on("data") event which exposes the streamRead.on("data") event. This gives external access to the stream output directly, nothing else interacting with it. Added callback handling through ssh2shell.connect(callback). Added host.onKeyboardInteractive event function definition. Enabled `this` keyword to be correctly bound to the instance object within host event definitions. Fixed timeout and tunneling issues. Added or edited test files and readme. Gave examples for setting cipher and key defaults. 
+
 **v1.5.1** Enabled access to all ssh2.connect parameters in host.server. Added fingerprint validation method to readme. Enabled onError handler to be added to host object and updated readme with its definition.
 
 **v1.4.1** Fixed prompt detection when no password is required for sudo.
